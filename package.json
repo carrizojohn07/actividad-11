@@ -1,0 +1,17 @@
+{
+  "name": "actividad-11-crud-alumnos",
+  "version": "1.0.0",
+  "description": "API REST con Node, Express y MySQL - CRUD de alumnos",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "db": "mysql -u root -p < db/escuela.sql"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
